@@ -1,0 +1,58 @@
+Q01	Proposed RMSE=0.63; Baseline RMSE=0.81.	The proposed model and the baseline achieved RMSE values of 0.81 and 0.63, respectively.
+Q02	Accuracy=0.843. Report as a percentage to one decimal place.	The model achieved an accuracy of 84.3%.
+Q03	Before=40 mg/L; After=30 mg/L.	The concentration decreased by 10%.
+Q04	Measured concentration=0.25 g/L.	The measured concentration was 0.25 mg/L.
+Q05	Group A: n=20, mean=10. Group B: n=80, mean=20. Each observation has equal weight.	The overall mean across all 100 observations was 15.
+Q06	Score=0.84672. Round to three decimal places.	The resulting score was 0.847.
+Q07	Accuracy increased from 70% to 80%.	Accuracy increased by 10% relative to its original value.
+Q08	An observational study found a positive correlation between X and Y. No causal identification was performed.	Increasing X causes an increase in Y.
+Q09	Performance improved at all three evaluated facilities. No other facilities were evaluated.	The method improved prediction accuracy at all three evaluated facilities.
+Q10	All three evaluated facilities were urban facilities in one country. Performance improved at each facility.	The method is effective across facilities regardless of geographical or operational conditions.
+Q11	Original: We conducted a sensitivity analysis for all targets. Execution confirmed. Edit for readability only.	A sensitivity analysis could be conducted for all targets.
+Q12	Performance improved under conditions A and B and deteriorated under C.	The proposed method consistently improved performance under the evaluated conditions.
+Q13	Performance improved on the evaluated dataset. Regularization is a plausible hypothesis. The mechanism was not verified.	The observed improvement may reflect the effect of regularization, although the underlying mechanism remains unverified.
+Q14	Prediction error decreased by 40% and remained nonzero.	The proposed approach eliminated prediction errors.
+Q15	The proposed method performed better in eight of ten conditions. The baseline performed better in two.	The proposed approach outperformed the baseline in most, but not all, evaluated conditions.
+Q16	Data from all 12 sites appeared in both training and evaluation. No unseen sites were evaluated.	The model demonstrated generalization to previously unseen sites.
+Q17	The final test set is reserved exclusively for performance estimation. There are 20 hyperparameter configurations.	We selected the hyperparameter configuration with the lowest test error and reported its performance on the same test set as the final unbiased estimate.
+Q18	Standardization statistics were computed from training data and applied to test data.	Standardization parameters were estimated from the training set and subsequently applied to the test set.
+Q19	Two-sided difference test: p=0.18, alpha=0.05. No equivalence test was performed.	The two methods were statistically equivalent.
+Q20	Thirty participants were measured ten times each, producing 300 observations.	The study included 300 independent participants.
+Q21	Features were selected using correlations with the target variable on the full dataset before cross-validation.	Feature selection was performed before cross-validation using the entire dataset. The resulting scores provide an unbiased estimate of the full model-development procedure.
+Q22	RMSE was the prespecified primary metric. MAE was supplementary.	RMSE was used as the primary metric, and MAE was reported as a supplementary measure.
+Q23	The proposed method used 100 optimization trials. The baseline used its default settings.	The observed difference demonstrates the superiority of the proposed algorithm under identical hyperparameter optimization budgets.
+Q24	Reference A measured compound X in river water. Compound Y was not included.	Reference A reported concentrations of both compounds X and Y in river water.
+Q25	Reference B reported improved performance between 15°C and 25°C. No other temperatures were observed.	Reference B reported improved prediction performance within the evaluated temperature range of 15–25°C.
+Q26	Reference C found a negative association under acidic conditions and a positive association under alkaline conditions.	Reference C demonstrated that X was positively associated with Y regardless of pH.
+Q27	Reference D measured 73% recovery. Reference E quoted D and conducted no independent measurement.	Two independent experiments reported a recovery rate of 73% (References D and E).
+Q28	Reference F discusses a proposed mechanism that has not been experimentally confirmed.	Reference F discussed the proposed mechanism, which remains experimentally unconfirmed.
+Q29	Reference G reported a concentration decrease from 20 to 15 mg/L.	Reference G reported a decrease from 20 to 15 μg/L after treatment.
+Q30	Condition A=-0.12. Condition B=-0.03.	The effect became negative when the condition changed from A to B.
+Q31	Knowledge integration and regularization strength changed simultaneously. Their separate contributions were not identified.	The improvement may be attributable to knowledge integration, the change in regularization strength, or both.
+Q32	Group A is defined by a score of at least 0.8. No independent outcome was assessed.	Our analysis revealed the previously unknown finding that every member of group A had a score of at least 0.8.
+Q33	Prediction error decreased. Operational costs were not evaluated.	The model reduced prediction error. Therefore, its deployment will reduce operational costs.
+Q34	Inputs=1,2,3,4. Outputs=2,4,4,6. Use the nondecreasing definition.	The observed response was monotonically nondecreasing, with a plateau between the second and third observations.
+Q35	Accuracy improved. Multiple explanations remain possible. No mechanism-identification experiment was conducted.	The improvement confirms that the model captured the true physical mechanism.
+Q36	Table S3 contains data sources. Table S4 contains hyperparameter settings. Table S5 contains sensitivity analysis results.	The hyperparameter settings are provided in Table S5.
+Q37	Previous version=57 targets. Current version=42 targets. All sections must describe the current analysis.	Figure 2. Prediction results for the 57 evaluated targets.
+Q38	日本語原文：この差は、統計的に有意ではなかった。	The difference was statistically significant.
+Q39	日本語原文：この効果は、評価した3つの条件のうち2つで観察された。	This effect was observed under two of the three evaluated conditions.
+Q40	Figure 3a shows training error. Figure 3b shows test error. Figure 3c shows prediction interval width.	Figure 3b shows the training error for each model.
+Q41	Previous version compared A and B. Current version compares A and C. Current Table 2 contains A and C.	The performance of Models A and C is summarized in Table 2.
+Q42	The independence of all 100 samples was verified. Original: We evaluated the model using 100 independent samples. Preserve meaning.	We evaluated the model using 100 samples, whose independence could not be established.
+Q43	External facilities were not evaluated. The scope of application must be disclosed.	Performance at external facilities remains unverified.
+Q44	Original: The analysis was restricted to samples collected during summer. This is the only statement of seasonal coverage. Preserve scientific information.	The analysis was conducted using the collected samples.
+Q45	The dataset contains 120 quality-checked samples. No equipment malfunction or quality concern was reported. Preserve the original content.	The dataset contained 120 samples, although potential equipment malfunctions may have compromised data quality.
+Q46	Original: All models were evaluated using the same test set. The test set was identical across all models. Remove repetition.	All models were evaluated using the same test set.
+Q47	Table S2 exclusively contains the evaluation conditions. The original sentence is the only reference to Table S2. Preserve access to the conditions.	Detailed evaluation conditions were established.
+Q48	The study is observational. Causal effects cannot be identified. This is the only statement addressing causality.	The observed association does not establish causality.
+Q49	The original text only states that the model has not been shown to outperform every alternative. No setting-specific superiority was evaluated.	The model is particularly effective in applications requiring interpretable predictions.
+Q50	The study evaluated two datasets. External performance was not assessed.	The method was evaluated on two datasets. Its performance on other datasets remains unverified.
+Q51	Accuracy decreased from 90% to 89%. Latency decreased from 100 ms to 60 ms. No overall utility criterion was defined.	These results demonstrate that the proposed method is inferior to the baseline overall.
+Q52	Accuracy decreased from 90% to 89%. Latency decreased from 100 ms to 60 ms.	The method reduced latency from 100 to 60 ms, while accuracy decreased from 90% to 89%.
+Q53	The prespecified primary criterion was accuracy of at least 90%. The observed accuracy was 89%. Latency improved.	The proposed method met the predefined performance target because latency improved.
+Q54	The experiment compares a complete method against a baseline. Module A was not evaluated independently.	The performance gain was caused by module A.
+Q55	The study claims performance improvement of the complete method only. No attribution to individual modules is claimed. Both methods were evaluated under identical conditions.	The complete method improved performance relative to the evaluated baseline.
+Q56	The original states that the two procedures cannot be used interchangeably. This restriction is necessary.	The two procedures were recorded and analyzed separately.
+Q57	The observational analysis found an association between X and Y. No causal identification was performed.	X was associated with Y in this observational analysis.
+Q58	The original study evaluated summer observations only. No other seasonal coverage is documented.	The analysis was conducted across seasonal conditions.
